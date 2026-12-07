@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "hono": "^4.13.13",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "wrangler": "^4.149.0"
